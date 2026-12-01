@@ -10,4 +10,9 @@ public class Directeur {
         MonteurPizza pizzaReine = new MonteurPizzaReine();
         return pizzaReine.getPizza();
     }
+
+    public Pizza construirePizzaMexicaine() {
+        MonteurPizza pizzaMexicaine = new MonteurPizzaMexicaine();
+        return pizzaMexicaine.getPizza();
+    }
 }

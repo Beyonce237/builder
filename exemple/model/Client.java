@@ -9,5 +9,8 @@ public class Client {
 
         System.out.println(".......................Pizza Piquante Fabriquée..................");
         directeur.construirePizzaPiquante().print();
+
+        System.out.println(".......................Pizza Mexicaine Fabriquée..................");
+        directeur.construirePizzaMexicaine().print();
     }
 }
